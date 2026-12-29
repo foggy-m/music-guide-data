@@ -27,13 +27,13 @@ time{color:var(--muted)}summary{cursor:pointer;margin-top:5px;font-size:14px}ul{
 <main>
 <header><div><small>音乐发现　/　浏览器扩展</small><h1>换一双耳朵听。</h1>
 <p>从乐评、音乐人和独立频道发现单曲、专辑与歌单，留下想再听的作品。</p>
-<a class="cta" href="music-guide-1.9.0.zip" download>下载插件 1.9.0　↓</a></div></header>
+<a class="cta" href="music-guide-1.10.0.zip" download>下载插件 1.10.0　↓</a></div></header>
 <details><summary>如何安装或升级</summary><p>将压缩包解压到固定文件夹，在 Tabbit 扩展管理页开启开发者模式，选择「加载已解压的扩展程序」，选中含 manifest.json 的目录。升级前先在插件设置导出收藏，然后覆盖原目录并点「重新加载」。请保留原来的扩展和浏览器配置。</p></details>
 <section id="history"><div><h2>更新记录</h2><small id="stat" role="status">正在读取归档…</small></div>
 <div id="list" style="display:block;width:100%"></div><button hidden id="more">查看更多记录</button></section>
-<section id="privacy"><h2>数据与隐私</h2><p>插件在浏览器本机保存收藏、清单、偏好和频道。更新时从 GitHub Pages 读取公开音乐资料，不上传这些个人内容。查看作品图片、原文和自定义订阅时，浏览器会连接相应网站。网站可能收到正常网络请求信息。使用前可在插件里选择是否开启更新和网站辅助功能。</p>
+<section id="privacy"><h2>数据与隐私</h2><p>插件在浏览器本机保存收藏、清单、偏好和频道。开启「减少重复推荐」时，本机还会记录近 14 天看过的推荐标识，最多 240 个。关闭并保存会清除这份记录。更新时从 GitHub Pages 读取公开音乐资料，不上传这些个人内容。查看作品图片、原文和自定义订阅时，浏览器会连接相应网站。网站可能收到正常网络请求信息。使用前可在插件里选择是否开启更新和网站辅助功能。</p>
 <p>曲目、配图和评分均保留来源。这里显示采集检查时间，作品卡片显示原发日期。音乐和视频由原平台提供。</p></section>
-<footer><a href="feed.json">当前清单</a><a href="health.json">渠道状态</a><a href="https://github.com/foggy-m/music-guide-data/commits/main/">历史版本 ↗</a></footer>
+<footer><a href="recent.json">近期推荐</a><a href="feed.json">当前清单</a><a href="health.json">渠道状态</a><a href="https://github.com/foggy-m/music-guide-data/commits/main/">历史版本 ↗</a></footer>
 </main>
 <script>
 const get=id=>document.getElementById(id);
